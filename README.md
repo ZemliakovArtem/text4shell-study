@@ -100,7 +100,7 @@ for scenario in scenario1-unused scenario2-safe scenario3-direct scenario4-refle
     --language=java \
     --overwrite \
     --source-root="$scenario" \
-    --command="mvn -q clean compile -f $scenario/pom.xml"
+    --build-mode=none
 
   codeql database analyze "results/db-$scenario" \
     codeql/java-queries:codeql-suites/java-security-extended.qls \
