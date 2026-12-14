@@ -1,0 +1,4 @@
+scenario1-unused -> Hello ${java:version}
+scenario2-safe -> Hello ${java:version}
+scenario3-direct -> Java version 17.0.21.0.3
+scenario4-reflection -> Java version 17.0.21.0.3

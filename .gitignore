@@ -1,0 +1,5 @@
+.env
+*.key
+target/
+results/db-*/
+.DS_Store
